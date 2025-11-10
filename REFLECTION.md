@@ -51,6 +51,6 @@ This project taught me not just technical skills, but also how to use AI smartly
 
 ---
 
-**Ayush Dubey**  
+**Amit Mondal**  
 MCA — Maulana Azad National Institute of Technology (MANIT), Bhopal  
 November 2025
